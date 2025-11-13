@@ -90,7 +90,7 @@ nav a {
 
 button {
     background-color: var(--color1);
-    border-radius: 10px;
+    border-radius: 20px;
     color: white;
     border: none;
     padding: 10px 20px;
