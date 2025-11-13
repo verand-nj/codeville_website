@@ -70,7 +70,7 @@ nav ul {
 nav li {
     display: inline;
     padding: 10px;
-    border-top-right-radius: 15px;
+    border-top-right-radius: 16px;
     border-top-left-radius: 15px;
     transition: background-color 0.3s;
 }
@@ -90,7 +90,7 @@ nav a {
 
 button {
     background-color: var(--color1);
-    border-radius: 10px;
+    border-radius: 20px;
     color: white;
     border: none;
     padding: 10px 20px;
